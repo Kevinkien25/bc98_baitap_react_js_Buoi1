@@ -4,7 +4,7 @@ export default function Item({
   title = "Card title",
   description = "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sapiente esse necessitatibus neque.",
   buttonText = "Find Out More!",
-  imageSrc = "/placeholder-500x325.svg",
+  imageSrc = "/images/placeholder-500x325.svg",
   imageAlt = "500 x 325",
 }) {
   return (
